@@ -1,0 +1,420 @@
+/* Muse-te-explica — landing page
+   Paleta: lilás claro de fundo, roxo noturno no hero, laranja no botão principal.
+   Sem dependências externas: só este arquivo + script.js. */
+
+:root {
+  --roxo-escuro: #1e1033;
+  --roxo: #2d1b4e;
+  --roxo-medio: #7c3aed;
+  --lilas: #f2edff;
+  --lilas-borda: #ddd2f7;
+  --laranja: #ff7a1a;
+  --laranja-escuro: #e56a0a;
+  --azul: #2563eb;
+  --texto: #241a33;
+  --texto-claro: #5b4d6e;
+  --branco: #ffffff;
+  --verde-whats: #22a35a;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--lilas);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.container-estreito { max-width: 760px; }
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+
+h2 { font-size: 1.75rem; }
+
+a { color: var(--azul); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* ---------- Topo: só a marca ---------- */
+.topo {
+  background: var(--branco);
+  border-bottom: 1px solid var(--lilas-borda);
+}
+
+.topo-interno {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.marca {
+  font-weight: 900;
+  font-size: 1.35rem;
+  color: var(--roxo-escuro);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.marca-sub {
+  font-size: 0.9rem;
+  color: var(--texto-claro);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--roxo-escuro);
+  color: var(--branco);
+  text-align: center;
+  padding: 72px 0 64px;
+}
+
+.hero-olho {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--laranja);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+.hero-apoio {
+  font-size: 1.15rem;
+  color: #d9cdf2;
+  max-width: 640px;
+  margin: 0 auto 28px;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--laranja);
+  color: var(--branco);
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-decoration: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 30px;
+  cursor: pointer;
+}
+
+.botao:hover { background: var(--laranja-escuro); }
+
+.botao-grande { font-size: 1.15rem; padding: 16px 36px; }
+
+.botao-secundario {
+  background: var(--roxo);
+  font-size: 0.95rem;
+  padding: 10px 22px;
+}
+
+.botao-whats {
+  background: var(--verde-whats);
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+}
+
+.hero-condicoes {
+  margin: 20px 0 0;
+  font-size: 0.95rem;
+  color: #d9cdf2;
+}
+
+.hero-condicoes strong { color: var(--branco); }
+
+.hero-prova {
+  margin: 18px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hero-prova span {
+  border: 1px solid #4b3672;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  color: #e6dcf7;
+}
+
+/* ---------- Seções ---------- */
+.secao { padding: 64px 0; }
+
+.secao-intro {
+  color: var(--texto-claro);
+  max-width: 640px;
+  margin: 0 0 28px;
+}
+
+.secao-destaque { background: var(--branco); }
+
+/* ---------- Motivos ---------- */
+.motivos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cartao {
+  background: var(--branco);
+  border: 1px solid var(--lilas-borda);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.cartao h3 { font-size: 1.1rem; color: var(--roxo-escuro); }
+.cartao p { margin: 0; color: var(--texto-claro); }
+
+/* ---------- Gerador de prompt ---------- */
+.gerador {
+  background: var(--lilas);
+  border: 1px solid var(--lilas-borda);
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 640px;
+}
+
+.gerador label {
+  display: block;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.gerador input,
+.gerador select {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: var(--texto);
+  background: var(--branco);
+  border: 1px solid var(--lilas-borda);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 0 0 16px;
+}
+
+.gerador-saida { margin-top: 20px; }
+
+.gerador-rotulo { font-weight: 700; margin: 0 0 8px; }
+
+.gerador-prompt {
+  background: var(--branco);
+  border-left: 4px solid var(--laranja);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 0 0 14px;
+}
+
+.gerador-copiado { color: var(--verde-whats); font-weight: 700; margin: 10px 0 0; }
+
+/* ---------- Redes ---------- */
+.redes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.rede {
+  display: block;
+  background: var(--branco);
+  border: 1px solid var(--lilas-borda);
+  border-radius: 14px;
+  padding: 18px 20px;
+  text-decoration: none;
+  color: var(--texto);
+}
+
+.rede:hover { border-color: var(--roxo-medio); }
+
+.rede-nome {
+  display: block;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--roxo-escuro);
+}
+
+.rede-usuario { color: var(--texto-claro); font-size: 0.95rem; }
+
+/* ---------- Guia ---------- */
+.secao-guia { background: var(--roxo); color: var(--branco); }
+
+.secao-guia h2 { font-size: 1.9rem; }
+
+.guia-olho {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--laranja);
+}
+
+.guia-descricao { color: #d9cdf2; }
+
+.guia-interno {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.guia-texto h3 { margin-top: 28px; }
+
+.guia-capitulos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 24px;
+}
+
+.guia-capitulos li {
+  padding: 4px 0 4px 20px;
+  position: relative;
+  color: #e6dcf7;
+  break-inside: avoid;
+}
+
+.guia-capitulos li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--laranja);
+  font-weight: 800;
+}
+
+.guia-preco {
+  font-size: 2rem;
+  font-weight: 900;
+  margin: 28px 0 8px;
+}
+
+.guia-preco span {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #d9cdf2;
+}
+
+.guia-risco { color: #d9cdf2; font-size: 0.95rem; }
+
+.guia-compra {
+  background: var(--branco);
+  color: var(--texto);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.guia-compra h3 { color: var(--roxo-escuro); }
+
+.guia-capa {
+  border-radius: 12px;
+  margin: 0 auto 24px;
+  max-width: 300px;
+  box-shadow: 0 8px 24px rgba(30, 16, 51, 0.25);
+}
+
+.guia-passos { margin: 0 0 20px; padding-left: 22px; }
+.guia-passos li { margin-bottom: 10px; }
+
+.guia-qr {
+  margin: 0 auto;
+  width: 220px;
+  border: 1px solid var(--lilas-borda);
+  border-radius: 12px;
+  padding: 8px;
+  background: var(--branco);
+}
+
+.guia-qr-legenda {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--texto-claro);
+  margin: 10px 0 0;
+}
+
+/* ---------- FAQ ---------- */
+.faq-item {
+  border: 1px solid var(--lilas-borda);
+  border-radius: 12px;
+  background: var(--branco);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.faq-pergunta {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-weight: 700;
+  color: var(--roxo-escuro);
+  background: none;
+  border: 0;
+  padding: 16px 20px;
+  cursor: pointer;
+}
+
+.faq-pergunta::after {
+  content: "+";
+  float: right;
+  color: var(--laranja);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.faq-item.aberto .faq-pergunta::after { content: "−"; }
+
+.faq-resposta { padding: 0 20px 16px; }
+.faq-resposta p { margin: 0; color: var(--texto-claro); }
+
+/* ---------- Rodapé ---------- */
+.rodape {
+  background: var(--roxo-escuro);
+  color: #d9cdf2;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.rodape-marca {
+  color: var(--branco);
+  font-weight: 900;
+  font-size: 1.2rem;
+  margin: 0 0 4px;
+}
+
+.rodape-texto { margin: 0 0 14px; }
+
+.rodape-redes a { color: var(--laranja); text-decoration: none; }
+.rodape-redes a:hover { text-decoration: underline; }
+
+/* ---------- Telas maiores ---------- */
+@media screen and (min-width: 640px) {
+  .motivos { grid-template-columns: 1fr 1fr; }
+  .redes { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 3rem; }
+}
+
+@media screen and (min-width: 900px) {
+  .guia-interno { grid-template-columns: 1.1fr 0.9fr; gap: 56px; }
+  .hero { padding: 96px 0 88px; }
+}

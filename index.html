@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muse-te-explica — Por que eu, Julio Santos, escolho trabalhar com a Muse</title>
+  <meta name="description" content="Aprenda Inteligência Artificial do zero, um passo por dia. Conheça o guia Muse AI — do iniciante ao avançado, por R$ 19,90 no Pix.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Topo: só a marca, sem menu cheio -->
+  <header class="topo">
+    <div class="container topo-interno">
+      <span class="marca">Muse-te-explica</span>
+      <span class="marca-sub">IA para Iniciantes</span>
+    </div>
+  </header>
+
+  <!-- Hero: um objetivo, uma ação -->
+  <section class="hero">
+    <div class="container hero-interno">
+      <p class="hero-olho">Julio Santos &bull; Muse-te-explica</p>
+      <h1>Por que eu escolho trabalhar com a Muse</h1>
+      <p class="hero-apoio">Eu aprendo Inteligência Artificial do zero, um passo por dia — e ensino do mesmo jeito: em linguagem simples, sem palavra difícil.</p>
+      <a class="botao botao-grande" href="#guia">Quero aprender IA do zero</a>
+      <p class="hero-condicoes">Guia completo por <strong>R$ 19,90 no Pix</strong> &bull; pagamento único, sem assinatura</p>
+      <p class="hero-prova">
+        <span>31 páginas</span>
+        <span>Prompts prontos</span>
+        <span>Linguagem simples</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Por que eu escolho a Muse -->
+  <section class="secao" id="porque">
+    <div class="container">
+      <h2>Por que eu escolho a Muse</h2>
+      <p class="secao-intro">Não é propaganda. É o que eu uso todos os dias para aprender e para criar o conteúdo que você vê por aqui.</p>
+      <div class="motivos">
+        <article class="cartao">
+          <h3>Ela explica em linguagem simples</h3>
+          <p>Eu peço e ela explica como se eu tivesse 10 anos: sem jargão, com exemplos do dia a dia. É assim que eu aprendo — e é assim que eu ensino.</p>
+        </article>
+        <article class="cartao">
+          <h3>Ela me ajuda a criar os vídeos e os posts</h3>
+          <p>Os conteúdos que você vê todos os dias — posts, roteiros, vídeos — nascem com a ajuda dela. Eu peço, ela sugere, e eu adapto do meu jeito.</p>
+        </article>
+        <article class="cartao">
+          <h3>Ela responde rápido</h3>
+          <p>Pergunto e a resposta vem na hora. Não fico travado esperando: aprendo, testo e sigo em frente no mesmo dia.</p>
+        </article>
+        <article class="cartao">
+          <h3>Ela está sempre disponível</h3>
+          <p>De manhã, à noite, no fim de semana: quando eu preciso estudar, criar ou tirar uma dúvida, ela está lá.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interação antes de qualquer cadastro: teste um prompt agora -->
+  <section class="secao secao-destaque" id="teste">
+    <div class="container">
+      <h2>Teste agora, de graça</h2>
+      <p class="secao-intro">Antes de comprar qualquer coisa, experimente o jeito que eu aprendo. Digite um assunto e gere seu primeiro prompt pronto para usar na Muse:</p>
+      <div class="gerador">
+        <label for="assunto">Um assunto que você quer aprender:</label>
+        <input type="text" id="assunto" placeholder="Ex.: juros compostos, Excel, inglês..." maxlength="80">
+        <label for="objetivo">O que você quer fazer com ele?</label>
+        <select id="objetivo">
+          <option value="entender">Entender o assunto</option>
+          <option value="resumir">Resumir em poucos pontos</option>
+          <option value="criar-post">Criar um post sobre ele</option>
+          <option value="estudar">Montar um plano de estudos de 7 dias</option>
+        </select>
+        <button class="botao" type="button" id="gerar">Gerar meu prompt</button>
+        <div class="gerador-saida" id="saida" hidden>
+          <p class="gerador-rotulo">Seu prompt pronto — copie e cole na Muse:</p>
+          <p class="gerador-prompt" id="prompt"></p>
+          <button class="botao botao-secundario" type="button" id="copiar">Copiar prompt</button>
+          <p class="gerador-copiado" id="copiado" hidden>Copiado! ✅</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nossas redes -->
+  <section class="secao" id="redes">
+    <div class="container">
+      <h2>Onde me encontrar</h2>
+      <p class="secao-intro">Conteúdo novo todos os dias — vídeos curtos, prompts prontos e dicas em linguagem simples.</p>
+      <div class="redes">
+        <a class="rede" href="https://www.instagram.com/ia.para.iniciantes.oficial" target="_blank" rel="noopener">
+          <span class="rede-nome">Instagram</span>
+          <span class="rede-usuario">@ia.para.iniciantes.oficial</span>
+        </a>
+        <a class="rede" href="https://www.facebook.com/profile.php?id=61597380923557" target="_blank" rel="noopener">
+          <span class="rede-nome">Facebook</span>
+          <span class="rede-usuario">Página Muse-te-explica</span>
+        </a>
+        <a class="rede" href="https://www.youtube.com/@muse-te-explica" target="_blank" rel="noopener">
+          <span class="rede-nome">YouTube</span>
+          <span class="rede-usuario">@muse-te-explica</span>
+        </a>
+        <a class="rede" href="https://www.tiktok.com/@juliosantos11109" target="_blank" rel="noopener">
+          <span class="rede-nome">TikTok</span>
+          <span class="rede-usuario">@juliosantos11109</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- O guia à venda -->
+  <section class="secao secao-guia" id="guia">
+    <div class="container guia-interno">
+      <div class="guia-texto">
+        <p class="guia-olho">Guia em PDF &bull; 31 páginas &bull; em português</p>
+        <h2>Muse AI — do iniciante ao avançado</h2>
+        <p class="guia-descricao">O passo a passo completo para aprender Inteligência Artificial do zero, um passo por dia, com tutoriais e prompts prontos. Sem palavra difícil, sem enrolação.</p>
+        <h3>O que tem dentro</h3>
+        <ul class="guia-capitulos">
+          <li>O que é a Muse</li>
+          <li>Como começar</li>
+          <li>O básico, passo a passo</li>
+          <li>Escrever com a Muse</li>
+          <li>Estudar com a Muse</li>
+          <li>Criação de conteúdo</li>
+          <li>Arquivos e conexões</li>
+          <li>Automações</li>
+          <li>Recursos avançados</li>
+          <li>Prompts prontos</li>
+          <li>Erros comuns</li>
+          <li>Plano de 7 dias</li>
+        </ul>
+        <p class="guia-preco">R$ 19,90 <span>no Pix &bull; pagamento único, sem assinatura</span></p>
+        <p class="guia-risco">Sem mensalidade e sem surpresa: você paga uma vez e o guia é seu. Se tiver qualquer dúvida antes de comprar, chama no WhatsApp.</p>
+      </div>
+      <div class="guia-compra">
+        <img class="guia-capa" src="capa-guia.jpg" alt="Capa do guia Muse AI — do iniciante ao avançado" width="620" height="877">
+        <h3>Como comprar</h3>
+        <ol class="guia-passos">
+          <li><strong>Pague R$ 19,90 no Pix</strong> escaneando o QR code abaixo com o app do seu banco.</li>
+          <li><strong>Mande o comprovante</strong> no WhatsApp ou na DM do Instagram ou do Facebook.</li>
+          <li><strong>Receba o PDF</strong> — a entrega é feita manualmente, assim que o pagamento for confirmado.</li>
+        </ol>
+        <img class="guia-qr" src="qrcode-pix-guia.png" alt="QR Code Pix para pagar R$ 19,90 pelo guia Muse AI" width="265" height="265">
+        <p class="guia-qr-legenda">Escaneie com o app do seu banco — R$ 19,90</p>
+        <a class="botao botao-whats" href="https://wa.me/553391721568" target="_blank" rel="noopener">Mandar o comprovante no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="secao" id="faq">
+    <div class="container container-estreito">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">O que é o guia &ldquo;Muse AI — do iniciante ao avançado&rdquo;?</button>
+          <div class="faq-resposta" hidden>
+            <p>É um guia em PDF com 31 páginas, em português, em 13 capítulos: do zero ao avançado — o que é a Muse, como começar, escrever, estudar, criar conteúdo, trabalhar com arquivos, conexões, automações, prompts prontos, erros comuns e um plano de 7 dias.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">Como eu pago?</button>
+          <div class="faq-resposta" hidden>
+            <p>No Pix: R$ 19,90, valor fixo, escaneando o QR code desta página com o app do seu banco. É um pagamento único — não tem assinatura nem mensalidade.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">Como eu recebo o guia?</button>
+          <div class="faq-resposta" hidden>
+            <p>Depois de pagar, mande o comprovante no WhatsApp ou na DM do Instagram ou do Facebook. A entrega é feita manualmente, assim que o pagamento for confirmado, e você recebe o PDF.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">A Muse é grátis?</button>
+          <div class="faq-resposta" hidden>
+            <p>Sim: a Muse tem plano gratuito, com limite semanal de uso, e planos pagos. O guia mostra como começar de graça e explica os planos com transparência.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">Preciso saber alguma coisa antes de começar?</button>
+          <div class="faq-resposta" hidden>
+            <p>Não. O guia foi feito para quem está começando do zero, em linguagem simples, um passo por dia. Se você sabe usar o celular, consegue acompanhar.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta" type="button" aria-expanded="false">O guia serve para quem já usa outra IA?</button>
+          <div class="faq-resposta" hidden>
+            <p>O guia é sobre a Muse, mas os conceitos de prompts, estudos e criação de conteúdo servem para qualquer IA. Se você já usa outra, vai aproveitar a mesma base.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <p class="rodape-marca">Muse-te-explica</p>
+      <p class="rodape-texto">Aprenda Inteligência Artificial do zero, um passo por dia.</p>
+      <p class="rodape-redes">
+        <a href="https://www.instagram.com/ia.para.iniciantes.oficial" target="_blank" rel="noopener">Instagram</a>
+        &bull;
+        <a href="https://www.facebook.com/profile.php?id=61597380923557" target="_blank" rel="noopener">Facebook</a>
+        &bull;
+        <a href="https://www.youtube.com/@muse-te-explica" target="_blank" rel="noopener">YouTube</a>
+        &bull;
+        <a href="https://www.tiktok.com/@juliosantos11109" target="_blank" rel="noopener">TikTok</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
