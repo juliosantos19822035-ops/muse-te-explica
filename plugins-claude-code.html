@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 plugins gratuitos pro Claude Code — Muse-te-explica</title>
+  <meta name="description" content="5 plugins gratuitos para o Claude Code: OmniRoute, Claude-Mem, Headroom, Claude Code Setup e Task Observer. O que cada um faz, como instalar e o aviso honesto: o Claude Code é pago.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Só o que esta página precisa além do styles.css: blocos de comando, aviso e número do plugin. */
+    .comando {
+      background: #1e1033;
+      color: #f4f4f8;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      overflow-x: auto;
+      font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .aviso {
+      background: #fff7e6;
+      border: 1px solid #f2a65a;
+      border-left: 4px solid #ff7a1a;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 0 0 28px;
+    }
+    .aviso h3 { color: #1e1033; margin-top: 0; }
+    .aviso p { margin: 0 0 8px; color: #5b4d6e; }
+    .aviso p:last-child { margin-bottom: 0; }
+    .plugin { margin-bottom: 20px; }
+    .plugin-numero {
+      display: inline-block;
+      background: #ff7a1a;
+      color: #ffffff;
+      font-weight: 900;
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+    .plugin h3 { font-size: 1.25rem; }
+    .plugin .atencao { color: #5b4d6e; }
+    .plugin .atencao strong { color: #241a33; }
+    .plugin-links { margin: 12px 0 0; }
+    .plugin-links a { font-weight: 700; }
+    .requisitos-lista { margin: 0; padding-left: 22px; }
+    .requisitos-lista li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+
+  <!-- Topo: só a marca, sem menu cheio -->
+  <header class="topo">
+    <div class="container topo-interno">
+      <span class="marca">Muse-te-explica</span>
+      <span class="marca-sub">IA para Iniciantes</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-interno">
+      <p class="hero-olho">Julio Santos &bull; Muse-te-explica</p>
+      <h1>5 plugins gratuitos pro Claude Code</h1>
+      <p class="hero-apoio">O Claude Code é o programa da Anthropic que programa junto com você no terminal. Ele tem 3 problemas chatos: o limite de uso acaba no meio da tarefa, ele esquece tudo quando a sessão termina e ele gasta token demais. Estes 5 plugins gratuitos resolvem isso — um por um, em linguagem simples.</p>
+      <p class="hero-prova">
+        <span>5 plugins</span>
+        <span>Todos grátis</span>
+        <span>Uns 15 minutos</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Aviso honesto -->
+  <section class="secao">
+    <div class="container container-estreito">
+      <div class="aviso">
+        <h3>⚠️ Antes de tudo: o Claude Code é pago</h3>
+        <p>Os 5 plugins desta página são <strong>gratuitos</strong>. Mas o Claude Code em si <strong>não é grátis</strong>: ele vem incluído nos planos pagos da Anthropic — o Pro custa <strong>US$ 20 por mês</strong> (ou US$ 17 por mês no plano anual), e o plano gratuito não inclui o Claude Code. Preço conferido em <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> em 07/12/2026 — a Anthropic pode mudar os valores, então confira lá antes de assinar.</p>
+        <p>Ou seja: você não paga nada pelos plugins, mas precisa de uma assinatura ativa para usar o Claude Code. Não caia em promessa de "Claude Code grátis" — não existe versão oficial gratuita dele.</p>
+      </div>
+
+      <h2>O que você precisa antes de começar</h2>
+      <ul class="requisitos-lista">
+        <li><strong>Claude Code instalado</strong> e uma assinatura ativa (plano Pro ou superior).</li>
+        <li><strong>Node.js</strong> instalado — OmniRoute, Claude-Mem e Task Observer precisam dele.</li>
+        <li><strong>Python 3.10 ou mais novo</strong> — só para o Headroom.</li>
+        <li><strong>Uns 15 minutos</strong> para instalar os 5, um de cada vez.</li>
+      </ul>
+      <p class="secao-intro">Dica de quem está aprendendo junto: instale um, teste, e só depois passe para o próximo. Se algo der errado, você sabe exatamente qual foi.</p>
+    </div>
+  </section>
+
+  <!-- Os 5 plugins -->
+  <section class="secao secao-destaque">
+    <div class="container container-estreito">
+
+      <!-- 1. OmniRoute -->
+      <article class="cartao plugin">
+        <span class="plugin-numero">Plugin 1</span>
+        <h3>OmniRoute — quando o limite acaba, ele troca de provedor sozinho</h3>
+        <p>Você está no meio de uma tarefa e o Claude Code para: "limite atingido". O OmniRoute resolve isso ligando o Claude Code a vários provedores de IA que têm plano gratuito. Ele fica no meio do caminho: quando um provedor acaba ou falha, ele passa para o próximo sozinho, sem você perceber. Tudo roda no seu computador, e um painel no navegador mostra quanto de cada provedor ainda resta.</p>
+        <p><strong>Como instalar</strong> (no terminal, precisa do Node.js):</p>
+        <pre class="comando">npm install -g omniroute
+omniroute</pre>
+        <p>O segundo comando abre o painel no navegador. Lá, em <strong>Providers</strong>, você conecta os provedores gratuitos que quiser, cada um com a sua própria conta.</p>
+        <p class="atencao"><strong>Preste atenção:</strong> os tokens gratuitos são dos outros provedores, não do OmniRoute — cada um tem suas próprias regras, limites e pode encerrar o plano gratuito quando quiser. E o seu código vai para o provedor que responder na hora, não só para a Anthropic. Leia os termos de cada provedor antes de conectar.</p>
+        <p class="plugin-links">🔗 Repositório oficial: <a href="https://github.com/cheaper-inference/OmniRoute" target="_blank" rel="noopener">github.com/cheaper-inference/OmniRoute</a> (licença MIT)</p>
+      </article>
+
+      <!-- 2. Claude-Mem -->
+      <article class="cartao plugin">
+        <span class="plugin-numero">Plugin 2</span>
+        <h3>Claude-Mem — a memória que atravessa as sessões</h3>
+        <p>Todo dia é a mesma coisa: você abre o Claude Code e ele não lembra de nada de ontem. Você explica o projeto de novo, mostra o erro que já resolveu de novo, ensina as mesmas regras de novo. O Claude-Mem anota tudo o que o agente faz durante a sessão, resume, e na próxima sessão ele já começa com um índice do que importa — e puxa os detalhes só quando precisa. A próxima sessão continua de onde a última parou.</p>
+        <p><strong>Como instalar</strong> (no terminal, precisa do Node.js 20 ou mais novo):</p>
+        <pre class="comando">npx claude-mem install</pre>
+        <p>Ou, de dentro do Claude Code:</p>
+        <pre class="comando">/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem</pre>
+        <p>Depois reinicie o Claude Code. A memória fica guardada no seu computador, na pasta <code>~/.claude-mem</code>.</p>
+        <p class="atencao"><strong>Preste atenção:</strong> durante a instalação, ele oferece entrar com e-mail e começar um teste grátis de 30 dias do observador na nuvem — e essa parte pede um cartão. Você pode pular o login: passe a opção <code>--provider</code> na instalação ou defina <code>CLAUDE_MEM_ONLINE_OPTIN=false</code>. E como ele grava o que o agente faz, nunca deixe ele gravar senhas ou segredos — o que estiver entre as marcas <code>&lt;private&gt; ... &lt;/private&gt;</code> não é guardado.</p>
+        <p class="plugin-links">🔗 Repositório oficial: <a href="https://github.com/thedotmack/claude-mem" target="_blank" rel="noopener">github.com/thedotmack/claude-mem</a> (licença Apache 2.0)</p>
+      </article>
+
+      <!-- 3. Headroom -->
+      <article class="cartao plugin">
+        <span class="plugin-numero">Plugin 3</span>
+        <h3>Headroom — menos tokens, mesmas respostas</h3>
+        <p>O Claude Code manda muita coisa para o modelo: saídas de ferramentas, arquivos, logs, resultados repetidos. Boa parte disso é enrolação — o mesmo erro copiado 50 vezes, um JSON gigante com o que interessa no meio. O Headroom comprime tudo isso antes de enviar: tira a repetição, guarda o original no seu computador e devolve na hora se o modelo precisar do texto completo. O próprio repositório mediu de 21% a 57% a menos de tokens de entrada em quatro testes com agentes — mas isso é o resultado dos testes deles, não uma promessa para o seu projeto.</p>
+        <p><strong>Como instalar</strong> (precisa do Python 3.10 ou mais novo):</p>
+        <pre class="comando">uv tool install --python 3.13 "headroom-ai[all]"
+headroom wrap claude</pre>
+        <p>Sem o <code>uv</code>, funciona com o pip também: <code>pip install "headroom-ai[all]"</code> e depois <code>headroom wrap claude</code>. O comando <code>wrap</code> abre o Claude Code já passando pelo Headroom — sem mudar nada no seu código.</p>
+        <p class="atencao"><strong>Preste atenção:</strong> texto comum comprime pouco — o ganho aparece mesmo em JSON, logs e saídas repetidas. E nada é enviado para fora para comprimir: tudo roda no seu computador.</p>
+        <p class="plugin-links">🔗 Repositório oficial: <a href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">github.com/headroomlabs-ai/headroom</a> (licença Apache 2.0)</p>
+      </article>
+
+      <!-- 4. Claude Code Setup -->
+      <article class="cartao plugin">
+        <span class="plugin-numero">Plugin 4</span>
+        <h3>Claude Code Setup — um raio-x do seu projeto</h3>
+        <p>Você abriu um projeto novo no Claude Code e não sabe o que configurar: precisa de hooks? De skills? De algum servidor MCP? Este plugin é da própria Anthropic: ele lê o seu projeto e recomenda só o que faz sentido para ele — os melhores hooks, skills, servidores MCP, subagentes e comandos. É como pedir uma segunda opinião antes de montar a sua configuração.</p>
+        <p><strong>Como instalar</strong> (de dentro do Claude Code, no projeto que você quer analisar):</p>
+        <pre class="comando">/plugin install claude-code-setup@claude-plugins-official</pre>
+        <p>Depois, se ele pedir, rode <code>/reload-plugins</code>. Aí é só perguntar, dentro do projeto:</p>
+        <pre class="comando">Recommend automations for this project</pre>
+        <p>Ele devolve um relatório com as recomendações — e você decide o que instalar.</p>
+        <p class="atencao"><strong>Preste atenção:</strong> ele só recomenda, não instala nada sozinho — e não muda nenhum arquivo do seu projeto. É um plugin para usar uma vez por projeto, quando você ainda não montou a sua automação. Depois que a sua configuração já está pronta, ele não tem muito mais a dizer.</p>
+        <p class="plugin-links">🔗 Catálogo oficial da Anthropic: <a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener">github.com/anthropics/claude-plugins-official</a> (licença Apache 2.0)</p>
+      </article>
+
+      <!-- 5. Task Observer -->
+      <article class="cartao plugin">
+        <span class="plugin-numero">Plugin 5</span>
+        <h3>Task Observer — suas skills melhorando sozinhas (com a sua aprovação)</h3>
+        <p>Você criou suas skills, usou por semanas, corrigiu o Claude várias vezes — e as skills continuam iguais, com os mesmos erros. O Task Observer fica assistindo as suas sessões de trabalho, anota as correções que você faz e os trabalhos que se repetem, e sugere melhorias para as suas skills — ou até novas skills para o que você faz sempre. Ele não muda nada sozinho: cada mudança vira uma proposta, e só entra depois que você aprovar. E ele observa a si mesmo também: se o jeito dele de observar puder melhorar, ele anota isso também.</p>
+        <p><strong>Como instalar</strong> (no terminal, precisa do Node.js):</p>
+        <pre class="comando">npx skills@1.8.1 add rebelytics/one-skill-to-rule-them-all --skill task-observer</pre>
+        <p>Com <code>-g</code> no final, instala para todos os projetos. Ou, como plugin, de dentro do Claude Code:</p>
+        <pre class="comando">/plugin marketplace add rebelytics/one-skill-to-rule-them-all
+/plugin install task-observer@one-skill-to-rule-them-all</pre>
+        <p><strong>Depois de instalar, ative:</strong> instalar não basta. Você precisa adicionar o hook de início de sessão e o bloco de ativação no seu <code>CLAUDE.md</code>, como explica o arquivo <code>references/environments.md</code> do repositório. Sem isso, ele fica instalado mas nunca entra em ação — e a prova é que a pasta de observações não aparece depois de algumas sessões de trabalho de verdade.</p>
+        <p class="atencao"><strong>Preste atenção:</strong> ele não é uma IA que evolui sozinha — é um observador que propõe, e você decide. O valor dele cresce junto com a sua biblioteca de skills: se você tem poucas skills, editar direto pode ser mais simples. Se a sua biblioteca está crescendo, é aí que ele paga o esforço.</p>
+        <p class="plugin-links">🔗 Repositório oficial: <a href="https://github.com/rebelytics/one-skill-to-rule-them-all" target="_blank" rel="noopener">github.com/rebelytics/one-skill-to-rule-them-all</a> (licença CC BY 4.0)</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Por onde começar -->
+  <section class="secao">
+    <div class="container container-estreito">
+      <h2>Por onde começar?</h2>
+      <p>Se você vai instalar só um hoje, comece pelo <strong>Claude Code Setup</strong>: ele lê o seu projeto e diz o que vale a pena — aí você instala o resto com mais certeza. Se o seu problema é o limite acabando no meio do trabalho, comece pelo <strong>OmniRoute</strong>. Se você passa o dia reexplicando tudo para o Claude, comece pelo <strong>Claude-Mem</strong>.</p>
+      <p>E lembra: os 5 são grátis, mas o Claude Code é pago. Nada aqui é promessa de "usar de graça" — é ferramenta gratuita em cima de uma assinatura paga.</p>
+      <p>
+        <a class="botao" href="index.html">← Voltar para a página inicial</a>
+        <a class="botao botao-secundario" href="index.html#guia">Pegar o guia grátis</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <p class="rodape-marca">Muse-te-explica</p>
+      <p class="rodape-texto">Aprenda Inteligência Artificial do zero, um passo por dia.</p>
+      <p class="rodape-redes">
+        <a href="https://www.instagram.com/ia.para.iniciantes.oficial" target="_blank" rel="noopener">Instagram</a>
+        &bull;
+        <a href="https://www.facebook.com/profile.php?id=61597380923557" target="_blank" rel="noopener">Facebook</a>
+        &bull;
+        <a href="https://www.youtube.com/@muse-te-explica" target="_blank" rel="noopener">YouTube</a>
+        &bull;
+        <a href="https://www.tiktok.com/@juliosantos11109" target="_blank" rel="noopener">TikTok</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
